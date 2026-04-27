@@ -1,0 +1,9 @@
+[build]
+  # FlutterをインストールしてWeb版をビルドするコマンド
+  command = "git clone https://github.com/flutter/flutter.git --depth 1 -b stable $HOME/flutter && $HOME/flutter/bin/flutter build web --release"
+  # 公開するディレクトリ
+  publish = "build/web"
+
+[build.environment]
+  # ビルドに必要な環境変数の設定（必要に応じて）
+  FLUTTER_HOME = "$HOME/flutter"

@@ -1,0 +1,500 @@
+[        ]   -Wno-dev ^
+[        ]   --no-warn-unused-cli ^
+[        ]   "-DCMAKE_BUILD_TYPE=release"
+[        ] Starting process 'command 'C:\Users\meime\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''. Working directory: C:\practice\books\books\android\app Command: C:\Users\meime\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe -HC:\flutter\packages\flutter_tools\gradle\src\main\scripts -DCMAKE_SYSTEM_NAME=Android -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_SYSTEM_VERSION=24 -DANDROID_PLATFORM=android-24 -DANDROID_ABI=armeabi-v7a -DCMAKE_ANDROID_ARCH_ABI=armeabi-v7a -DANDROID_NDK=C:\Users\meime\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_ANDROID_NDK=C:\Users\meime\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_TOOLCHAIN_FILE=C:\Users\meime\AppData\Local\Android\sdk\ndk\28.2.13676358\build\cmake\android.toolchain.cmake -DCMAKE_MAKE_PROGRAM=C:\Users\meime\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe -DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\practice\books\books\build\app\intermediates\cxx\release\5f2n1k17\obj\armeabi-v7a -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\practice\books\books\build\app\intermediates\cxx\release\5f2n1k17\obj\armeabi-v7a -BC:\practice\books\books\build\.cxx\release\5f2n1k17\armeabi-v7a -GNinja -Wno-dev --no-warn-unused-cli -DCMAKE_BUILD_TYPE=release
+[        ] Successfully started process 'command 'C:\Users\meime\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Received process result: 0
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : C:\practice\books\books\build\.cxx\release\5f2n1k17\armeabi-v7a\compile_commands.json.bin existed but not C:\practice\books\books\build\.cxx\release\5f2n1k17\armeabi-v7a\compile_commands.json
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : done executing cmake
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : JSON generation completed without problems
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Writing build model to C:\practice\books\books\build\app\intermediates\cxx\release\5f2n1k17\logs\armeabi-v7a\build_model.json
+[        ] Resolve mutations for :app:buildCMakeRelease[armeabi-v7a] (Thread[#5945,Execution worker Thread 5,5,main]) started.
+[        ] :app:buildCMakeRelease[armeabi-v7a] (Thread[#5945,Execution worker Thread 5,5,main]) started.
+[        ] > Task :app:buildCMakeRelease[armeabi-v7a]
+[        ] Caching disabled for task ':app:buildCMakeRelease[armeabi-v7a]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:buildCMakeRelease[armeabi-v7a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: starting build
+[        ] C/C++: reading expected JSONs
+[        ] C/C++: done reading expected JSONs
+[        ] C/C++: executing build commands for targets that produce .so files or executables
+[        ] C/C++: evaluate miniconfig
+[        ] C/C++: no libraries
+[        ] Resolve mutations for :app:configureCMakeRelease[x86_64] (Thread[#5945,Execution worker Thread 5,5,main]) started.
+[        ] :app:configureCMakeRelease[x86_64] (Thread[#5945,Execution worker Thread 5,5,main]) started.
+[+1105 ms] > Task :app:configureCMakeRelease[x86_64]
+[        ] Caching disabled for task ':app:configureCMakeRelease[x86_64]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:configureCMakeRelease[x86_64]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Start JSON generation. Platform version: 24 min SDK version: x86_64
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : rebuilding JSON C:\practice\books\books\build\.cxx\release\5f2n1k17\x86_64\android_gradle_build.json due to:
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : - no fingerprint file, will remove stale configuration folder
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : removing stale contents from 'C:\practice\books\books\build\.cxx\release\5f2n1k17\x86_64'
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : created folder 'C:\practice\books\books\build\.cxx\release\5f2n1k17\x86_64'
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : executing cmake @echo off
+[        ] "C:\\Users\\meime\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+[        ]   "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+[        ]   "-DCMAKE_SYSTEM_NAME=Android" ^
+[        ]   "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+[        ]   "-DCMAKE_SYSTEM_VERSION=24" ^
+[        ]   "-DANDROID_PLATFORM=android-24" ^
+[        ]   "-DANDROID_ABI=x86_64" ^
+[        ]   "-DCMAKE_ANDROID_ARCH_ABI=x86_64" ^
+[        ]   "-DANDROID_NDK=C:\\Users\\meime\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+[        ]   "-DCMAKE_ANDROID_NDK=C:\\Users\\meime\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+[        ]   "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\meime\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+[        ]   "-DCMAKE_MAKE_PROGRAM=C:\\Users\\meime\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+[        ]   "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\practice\\books\\books\\build\\app\\intermediates\\cxx\\release\\5f2n1k17\\obj\\x86_64" ^
+[        ]   "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\practice\\books\\books\\build\\app\\intermediates\\cxx\\release\\5f2n1k17\\obj\\x86_64" ^
+[        ]   "-BC:\\practice\\books\\books\\build\\.cxx\\release\\5f2n1k17\\x86_64" ^
+[        ]   -GNinja ^
+[        ]   -Wno-dev ^
+[        ]   --no-warn-unused-cli ^
+[        ]   "-DCMAKE_BUILD_TYPE=release"
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : @echo off
+[        ] "C:\\Users\\meime\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+[        ]   "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+[        ]   "-DCMAKE_SYSTEM_NAME=Android" ^
+[        ]   "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+[        ]   "-DCMAKE_SYSTEM_VERSION=24" ^
+[        ]   "-DANDROID_PLATFORM=android-24" ^
+[        ]   "-DANDROID_ABI=x86_64" ^
+[        ]   "-DCMAKE_ANDROID_ARCH_ABI=x86_64" ^
+[        ]   "-DANDROID_NDK=C:\\Users\\meime\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+[        ]   "-DCMAKE_ANDROID_NDK=C:\\Users\\meime\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+[        ]   "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\meime\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+[        ]   "-DCMAKE_MAKE_PROGRAM=C:\\Users\\meime\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+[        ]   "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\practice\\books\\books\\build\\app\\intermediates\\cxx\\release\\5f2n1k17\\obj\\x86_64" ^
+[        ]   "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\practice\\books\\books\\build\\app\\intermediates\\cxx\\release\\5f2n1k17\\obj\\x86_64" ^
+[        ]   "-BC:\\practice\\books\\books\\build\\.cxx\\release\\5f2n1k17\\x86_64" ^
+[        ]   -GNinja ^
+[        ]   -Wno-dev ^
+[        ]   --no-warn-unused-cli ^
+[        ]   "-DCMAKE_BUILD_TYPE=release"
+[        ] Starting process 'command 'C:\Users\meime\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''. Working directory: C:\practice\books\books\android\app Command: C:\Users\meime\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe -HC:\flutter\packages\flutter_tools\gradle\src\main\scripts -DCMAKE_SYSTEM_NAME=Android -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_SYSTEM_VERSION=24 -DANDROID_PLATFORM=android-24 -DANDROID_ABI=x86_64 -DCMAKE_ANDROID_ARCH_ABI=x86_64 -DANDROID_NDK=C:\Users\meime\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_ANDROID_NDK=C:\Users\meime\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_TOOLCHAIN_FILE=C:\Users\meime\AppData\Local\Android\sdk\ndk\28.2.13676358\build\cmake\android.toolchain.cmake -DCMAKE_MAKE_PROGRAM=C:\Users\meime\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe -DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\practice\books\books\build\app\intermediates\cxx\release\5f2n1k17\obj\x86_64 -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\practice\books\books\build\app\intermediates\cxx\release\5f2n1k17\obj\x86_64 -BC:\practice\books\books\build\.cxx\release\5f2n1k17\x86_64 -GNinja -Wno-dev --no-warn-unused-cli -DCMAKE_BUILD_TYPE=release
+[        ] Successfully started process 'command 'C:\Users\meime\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Received process result: 0
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : C:\practice\books\books\build\.cxx\release\5f2n1k17\x86_64\compile_commands.json.bin existed but not C:\practice\books\books\build\.cxx\release\5f2n1k17\x86_64\compile_commands.json
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : done executing cmake
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : JSON generation completed without problems
+[        ] C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Writing build model to C:\practice\books\books\build\app\intermediates\cxx\release\5f2n1k17\logs\x86_64\build_model.json
+[        ] Resolve mutations for :app:processReleaseResources (Thread[#5945,Execution worker Thread 5,5,main]) started.
+[        ] :app:processReleaseResources (Thread[#5945,Execution worker Thread 5,5,main]) started.
+[  +90 ms] Resolve mutations for :app:buildCMakeRelease[x86_64] (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :app:buildCMakeRelease[x86_64] (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] > Task :app:buildCMakeRelease[x86_64]
+[        ] Caching disabled for task ':app:buildCMakeRelease[x86_64]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:buildCMakeRelease[x86_64]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: starting build
+[        ] C/C++: reading expected JSONs
+[        ] C/C++: done reading expected JSONs
+[        ] C/C++: executing build commands for targets that produce .so files or executables
+[        ] C/C++: evaluate miniconfig
+[        ] C/C++: no libraries
+[        ] Resolve mutations for :app:mergeReleaseJniLibFolders (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :app:mergeReleaseJniLibFolders (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] > Task :app:mergeReleaseJniLibFolders
+[        ] Caching disabled for task ':app:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':app:mergeReleaseJniLibFolders' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\app\intermediates\merged_jni_libs\release\mergeReleaseJniLibFolders\out has been removed.
+[        ] The input changes require a full rebuild for incremental task ':app:mergeReleaseJniLibFolders'.
+[        ] Resolve mutations for :file_picker:mergeReleaseJniLibFolders (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :file_picker:mergeReleaseJniLibFolders (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] > Task :file_picker:mergeReleaseJniLibFolders
+[        ] Caching disabled for task ':file_picker:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':file_picker:mergeReleaseJniLibFolders' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\file_picker\intermediates\merged_jni_libs\release\mergeReleaseJniLibFolders\out has been removed.
+[        ] The input changes require a full rebuild for incremental task ':file_picker:mergeReleaseJniLibFolders'.
+[        ] Resolve mutations for :file_picker:mergeReleaseNativeLibs (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :file_picker:mergeReleaseNativeLibs (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] > Task :file_picker:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':file_picker:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :file_picker:copyReleaseJniLibsProjectOnly (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :file_picker:copyReleaseJniLibsProjectOnly (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] Resolve mutations for :flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders (Thread[#5941,Execution worker,5,main]) started.
+[        ] :flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders (Thread[#5941,Execution worker,5,main]) started.
+[        ] > Task :file_picker:copyReleaseJniLibsProjectOnly
+[        ] Caching disabled for task ':file_picker:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':file_picker:copyReleaseJniLibsProjectOnly' is not up-to-date because:
+[        ]   Output property 'outputDirectory' file C:\practice\books\books\build\file_picker\intermediates\library_jni\release\copyReleaseJniLibsProjectOnly\jni has been removed.
+[        ] > Task :flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders
+[        ] Caching disabled for task ':flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\flutter_plugin_android_lifecycle\intermediates\merged_jni_libs\release\mergeReleaseJniLibFolders\out has been removed.
+[        ] The input changes require a full rebuild for incremental task ':flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders'.
+[        ] work action resolve jni (project :file_picker) (Thread[#5941,Execution worker,5,main]) started.
+[        ] Resolve mutations for :flutter_plugin_android_lifecycle:mergeReleaseNativeLibs (Thread[#5941,Execution worker,5,main]) started.
+[        ] :flutter_plugin_android_lifecycle:mergeReleaseNativeLibs (Thread[#5941,Execution worker,5,main]) started.
+[        ] > Task :flutter_plugin_android_lifecycle:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':flutter_plugin_android_lifecycle:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly (Thread[#5941,Execution worker,5,main]) started.
+[        ] :flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly (Thread[#5941,Execution worker,5,main]) started.
+[        ] Resolve mutations for :image_picker_android:mergeReleaseJniLibFolders (Thread[#5949,Execution worker Thread 9,5,main]) started.
+[        ] :image_picker_android:mergeReleaseJniLibFolders (Thread[#5949,Execution worker Thread 9,5,main]) started.
+[        ] > Task :flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly
+[        ] Caching disabled for task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly' is not up-to-date because:
+[        ]   Output property 'outputDirectory' file C:\practice\books\books\build\flutter_plugin_android_lifecycle\intermediates\library_jni\release\copyReleaseJniLibsProjectOnly\jni has been removed.
+[        ] > Task :image_picker_android:mergeReleaseJniLibFolders
+[        ] Caching disabled for task ':image_picker_android:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':image_picker_android:mergeReleaseJniLibFolders' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\image_picker_android\intermediates\merged_jni_libs\release\mergeReleaseJniLibFolders\out has been removed.
+[        ] The input changes require a full rebuild for incremental task ':image_picker_android:mergeReleaseJniLibFolders'.
+[        ] work action resolve jni (project :flutter_plugin_android_lifecycle) (Thread[#5949,Execution worker Thread 9,5,main]) started.
+[        ] Resolve mutations for :image_picker_android:mergeReleaseNativeLibs (Thread[#5949,Execution worker Thread 9,5,main]) started.
+[        ] :image_picker_android:mergeReleaseNativeLibs (Thread[#5949,Execution worker Thread 9,5,main]) started.
+[        ] > Task :image_picker_android:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':image_picker_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :image_picker_android:copyReleaseJniLibsProjectOnly (Thread[#5949,Execution worker Thread 9,5,main]) started.
+[        ] :image_picker_android:copyReleaseJniLibsProjectOnly (Thread[#5949,Execution worker Thread 9,5,main]) started.
+[        ] Resolve mutations for :package_info_plus:mergeReleaseJniLibFolders (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] :package_info_plus:mergeReleaseJniLibFolders (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] > Task :image_picker_android:copyReleaseJniLibsProjectOnly
+[        ] Caching disabled for task ':image_picker_android:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':image_picker_android:copyReleaseJniLibsProjectOnly' is not up-to-date because:
+[        ]   Output property 'outputDirectory' file C:\practice\books\books\build\image_picker_android\intermediates\library_jni\release\copyReleaseJniLibsProjectOnly\jni has been removed.
+[        ] > Task :package_info_plus:mergeReleaseJniLibFolders
+[        ] Caching disabled for task ':package_info_plus:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':package_info_plus:mergeReleaseJniLibFolders' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\package_info_plus\intermediates\merged_jni_libs\release\mergeReleaseJniLibFolders\out has been removed.
+[        ] The input changes require a full rebuild for incremental task ':package_info_plus:mergeReleaseJniLibFolders'.
+[        ] work action resolve jni (project :image_picker_android) (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] Resolve mutations for :package_info_plus:mergeReleaseNativeLibs (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] :package_info_plus:mergeReleaseNativeLibs (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] > Task :package_info_plus:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':package_info_plus:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :package_info_plus:copyReleaseJniLibsProjectOnly (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] :package_info_plus:copyReleaseJniLibsProjectOnly (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] Resolve mutations for :path_provider_android:mergeReleaseJniLibFolders (Thread[#5947,Execution worker Thread 7,5,main]) started.
+[        ] :path_provider_android:mergeReleaseJniLibFolders (Thread[#5947,Execution worker Thread 7,5,main]) started.
+[        ] > Task :package_info_plus:copyReleaseJniLibsProjectOnly
+[        ] Caching disabled for task ':package_info_plus:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':package_info_plus:copyReleaseJniLibsProjectOnly' is not up-to-date because:
+[        ]   Output property 'outputDirectory' file C:\practice\books\books\build\package_info_plus\intermediates\library_jni\release\copyReleaseJniLibsProjectOnly\jni has been removed.
+[  +99 ms] > Task :path_provider_android:mergeReleaseJniLibFolders
+[        ] Caching disabled for task ':path_provider_android:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':path_provider_android:mergeReleaseJniLibFolders' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\path_provider_android\intermediates\merged_jni_libs\release\mergeReleaseJniLibFolders\out has been removed.
+[        ] The input changes require a full rebuild for incremental task ':path_provider_android:mergeReleaseJniLibFolders'.
+[        ] work action resolve jni (project :package_info_plus) (Thread[#5947,Execution worker Thread 7,5,main]) started.
+[        ] Resolve mutations for :path_provider_android:mergeReleaseNativeLibs (Thread[#5947,Execution worker Thread 7,5,main]) started.
+[        ] :path_provider_android:mergeReleaseNativeLibs (Thread[#5947,Execution worker Thread 7,5,main]) started.
+[        ] > Task :path_provider_android:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':path_provider_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :path_provider_android:copyReleaseJniLibsProjectOnly (Thread[#5947,Execution worker Thread 7,5,main]) started.
+[        ] :path_provider_android:copyReleaseJniLibsProjectOnly (Thread[#5947,Execution worker Thread 7,5,main]) started.
+[        ] Resolve mutations for :share_plus:mergeReleaseJniLibFolders (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :share_plus:mergeReleaseJniLibFolders (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] > Task :path_provider_android:copyReleaseJniLibsProjectOnly
+[        ] Caching disabled for task ':path_provider_android:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':path_provider_android:copyReleaseJniLibsProjectOnly' is not up-to-date because:
+[        ]   Output property 'outputDirectory' file C:\practice\books\books\build\path_provider_android\intermediates\library_jni\release\copyReleaseJniLibsProjectOnly\jni has been removed.
+[        ] > Task :share_plus:mergeReleaseJniLibFolders
+[        ] Caching disabled for task ':share_plus:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':share_plus:mergeReleaseJniLibFolders' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\share_plus\intermediates\merged_jni_libs\release\mergeReleaseJniLibFolders\out has been removed.
+[        ] The input changes require a full rebuild for incremental task ':share_plus:mergeReleaseJniLibFolders'.
+[        ] work action resolve jni (project :path_provider_android) (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] Resolve mutations for :share_plus:mergeReleaseNativeLibs (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :share_plus:mergeReleaseNativeLibs (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] > Task :share_plus:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':share_plus:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :share_plus:copyReleaseJniLibsProjectOnly (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :share_plus:copyReleaseJniLibsProjectOnly (Thread[#5950,Execution worker Thread 10,5,main]) started.
+[        ] Resolve mutations for :shared_preferences_android:mergeReleaseJniLibFolders (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :shared_preferences_android:mergeReleaseJniLibFolders (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] > Task :share_plus:copyReleaseJniLibsProjectOnly
+[        ] Caching disabled for task ':share_plus:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':share_plus:copyReleaseJniLibsProjectOnly' is not up-to-date because:
+[        ]   Output property 'outputDirectory' file C:\practice\books\books\build\share_plus\intermediates\library_jni\release\copyReleaseJniLibsProjectOnly\jni has been removed.
+[        ] > Task :shared_preferences_android:mergeReleaseJniLibFolders
+[        ] Caching disabled for task ':shared_preferences_android:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':shared_preferences_android:mergeReleaseJniLibFolders' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\shared_preferences_android\intermediates\merged_jni_libs\release\mergeReleaseJniLibFolders\out has been removed.
+[        ] The input changes require a full rebuild for incremental task ':shared_preferences_android:mergeReleaseJniLibFolders'.
+[        ] work action resolve jni (project :share_plus) (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] Resolve mutations for :shared_preferences_android:mergeReleaseNativeLibs (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :shared_preferences_android:mergeReleaseNativeLibs (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] > Task :shared_preferences_android:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':shared_preferences_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :shared_preferences_android:copyReleaseJniLibsProjectOnly (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] :shared_preferences_android:copyReleaseJniLibsProjectOnly (Thread[#5952,Execution worker Thread 12,5,main]) started.
+[        ] Resolve mutations for :app:writeReleaseAppMetadata (Thread[#5955,Execution worker Thread 15,5,main]) started.
+[        ] :app:writeReleaseAppMetadata (Thread[#5955,Execution worker Thread 15,5,main]) started.
+[        ] > Task :shared_preferences_android:copyReleaseJniLibsProjectOnly
+[        ] Caching disabled for task ':shared_preferences_android:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':shared_preferences_android:copyReleaseJniLibsProjectOnly' is not up-to-date because:
+[        ]   Output property 'outputDirectory' file C:\practice\books\books\build\shared_preferences_android\intermediates\library_jni\release\copyReleaseJniLibsProjectOnly\jni has been removed.
+[        ] > Task :app:writeReleaseAppMetadata
+[        ] Caching disabled for task ':app:writeReleaseAppMetadata' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:writeReleaseAppMetadata' is not up-to-date because:
+[        ]   Output property 'outputFile' file C:\practice\books\books\build\app\intermediates\app_metadata\release\writeReleaseAppMetadata\app-metadata.properties has been removed.
+[        ] work action resolve jni (project :shared_preferences_android) (Thread[#5955,Execution worker Thread 15,5,main]) started.
+[        ] Resolve mutations for :app:mergeReleaseNativeLibs (Thread[#5955,Execution worker Thread 15,5,main]) started.
+[        ] :app:mergeReleaseNativeLibs (Thread[#5955,Execution worker Thread 15,5,main]) started.
+[ +182 ms] Resolve mutations for :app:collectReleaseDependencies (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] :app:collectReleaseDependencies (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[ +402 ms] > Task :app:collectReleaseDependencies
+[        ] Caching disabled for task ':app:collectReleaseDependencies' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:collectReleaseDependencies' is not up-to-date because:
+[        ]   No history is available.
+[        ] Resolve mutations for :app:configureReleaseDependencies (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] :app:configureReleaseDependencies (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[  +94 ms] > Task :app:configureReleaseDependencies
+[        ] Caching disabled for task ':app:configureReleaseDependencies' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:configureReleaseDependencies' is not up-to-date because:
+[        ]   No history is available.
+[        ] Resolve mutations for :file_picker:createFullJarRelease (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] :file_picker:createFullJarRelease (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] > Task :file_picker:createFullJarRelease
+[        ] Caching disabled for task ':file_picker:createFullJarRelease' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':file_picker:createFullJarRelease' is not up-to-date because:
+[        ]   No history is available.
+[        ] work action resolve full.jar (project :file_picker) (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] work action resolve full.jar (project :file_picker) (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] Resolve mutations for :file_picker:extractProguardFiles (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] :file_picker:extractProguardFiles (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] > Task :file_picker:extractProguardFiles
+[        ] Caching disabled for task ':file_picker:extractProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Fast task
+[        ] Task ':file_picker:extractProguardFiles' is not up-to-date because:
+[        ]   No history is available.
+[        ] Resolve mutations for :flutter_plugin_android_lifecycle:createFullJarRelease (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] :flutter_plugin_android_lifecycle:createFullJarRelease (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] > Task :flutter_plugin_android_lifecycle:createFullJarRelease
+[        ] Caching disabled for task ':flutter_plugin_android_lifecycle:createFullJarRelease' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':flutter_plugin_android_lifecycle:createFullJarRelease' is not up-to-date because:
+[        ]   No history is available.
+[        ] work action resolve full.jar (project :flutter_plugin_android_lifecycle) (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] work action resolve full.jar (project :flutter_plugin_android_lifecycle) (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] Resolve mutations for :flutter_plugin_android_lifecycle:extractProguardFiles (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] :flutter_plugin_android_lifecycle:extractProguardFiles (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] > Task :flutter_plugin_android_lifecycle:extractProguardFiles
+[        ] Caching disabled for task ':flutter_plugin_android_lifecycle:extractProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Fast task
+[        ] Task ':flutter_plugin_android_lifecycle:extractProguardFiles' is not up-to-date because:
+[        ]   No history is available.
+[        ] Resolve mutations for :flutter_plugin_android_lifecycle:generateReleaseLintModel (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] :flutter_plugin_android_lifecycle:generateReleaseLintModel (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[ +109 ms] > Task :app:processReleaseResources
+[        ] Caching disabled for task ':app:processReleaseResources' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:processReleaseResources' is not up-to-date because:
+[        ]   Output property 'RClassOutputJar' file C:\practice\books\books\build\app\intermediates\compile_and_runtime_not_namespaced_r_class_jar\release\processReleaseResources\R.jar has been removed.
+[        ]   Output property 'linkedResourcesOutputDir' file C:\practice\books\books\build\app\intermediates\linked_resources_proto_format\release\processReleaseResources has been removed.
+[        ]   Output property 'linkedResourcesOutputDir' file C:\practice\books\books\build\app\intermediates\linked_resources_proto_format\release\processReleaseResources\linked-resources-proto-format-release.ap_ has been removed.
+[        ]   and more...
+[        ] The input changes require a full rebuild for incremental task ':app:processReleaseResources'.
+[        ] Aapt output file C:\practice\books\books\build\app\intermediates\linked_resources_proto_format\release\processReleaseResources\linked-resources-proto-format-release.ap_
+[+1197 ms] > Task :flutter_plugin_android_lifecycle:generateReleaseLintModel
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\0b8c65722c66640cf120e60317d42362\transformed\loader-1.0.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\5fb50349239706e8a6594e22cd560397\transformed\fragment-1.7.1 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\95ee91d8a897d16eed1ef302f2de9371\transformed\lifecycle-livedata-core-ktx-2.7.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\608dfc9e2582f51b81c1485fd62d55da\transformed\lifecycle-viewmodel-2.7.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\134d38681951a9cb59e105fa43ce6ab5\transformed\lifecycle-livedata-core-2.7.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\ee9028989d5df242a30968eb14819a13\transformed\lifecycle-livedata-2.7.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\57a4845aed7b5ba78f501c04d4c94c43\transformed\lifecycle-viewmodel-savedstate-2.7.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\7be6cf4f52d84b0f524b317232df5d4c\transformed\viewpager-1.0.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\1e42bd289ddf0f442a3fc01efb84d3ba\transformed\activity-1.8.1 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\00a453ff382677488707e15bb6af4386\transformed\customview-1.0.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\bd7e8451c9c7af9c0727ed7672bd833e\transformed\core-ktx-1.13.1 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\8cb437de8fdac72e2de918f9ee215ca3\transformed\core-1.13.1 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\81bfdcaf88a095985faf642cd08a6310\transformed\lifecycle-runtime-2.7.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\70c7f9c93d870d55aa75fb2befc1cc77\transformed\lifecycle-process-2.7.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\95cdd7ca87255f13e4af9ad26a5e03dc\transformed\core-runtime-2.2.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\75c850d93edffb1f0e79a2b1090091ce\transformed\versionedparcelable-1.1.1 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\a3c4bf2e80a7e6a2d3bfce7149bfaf69\transformed\savedstate-1.2.1 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\7217e782825a2d4d49e286a23835439b\transformed\window-1.2.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\684fec45a4a4620be950d54dccaf82cd\transformed\window-java-1.2.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\fac3bdbb065ba11aedd38e2ea2c0656c\transformed\startup-runtime-1.1.1 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\44f201f6ae2e842e99898292414fc732\transformed\annotation-experimental-1.4.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\f33585d6fc1e1b2a34e4c1d736d386ca\transformed\tracing-1.2.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\15a558128bbbec921e6710294f0a125f\transformed\relinker-1.4.5 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\875ffbd89ac9c7dfd0a91922397ce327\transformed\interpolator-1.0.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\8b553870adc7ac07c61aa64705ec7f72\transformed\core-1.0.0 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for AarTransform: C:\Users\meime\.gradle\caches\8.14\transforms\df5ed31f6e2668fd0cb1284d2affc9c1\transformed\profileinstaller-1.3.1 because:
+[        ]   Build cache is disabled
+[        ]   Caching not enabled.
+[        ] Caching disabled for D8BackportedMethodsGenerator: C:\Users\meime\.gradle\android\FakeDependency.jar because:
+[        ]   Build cache is disabled
+[        ] Caching disabled for task ':flutter_plugin_android_lifecycle:generateReleaseLintModel' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':flutter_plugin_android_lifecycle:generateReleaseLintModel' is not up-to-date because:
+[        ]   No history is available.
+[        ] work action resolve generateReleaseLintModel (project :flutter_plugin_android_lifecycle) (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] work action resolve generateReleaseLintModel (project :flutter_plugin_android_lifecycle) (Thread[#5944,Execution worker Thread 4,5,main]) started.
+[        ] Resolve mutations for :app:compileReleaseKotlin (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] :app:compileReleaseKotlin (Thread[#5942,Execution worker Thread 2,5,main]) started.
+[        ] > Task :app:compileReleaseKotlin FAILED
+[        ] Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugAndroidTestKotlin
+[        ] Caching disabled for BuildToolsApiClasspathEntrySnapshotTransform: C:\practice\books\books\build\app\intermediates\flutter\release\libs.jar because:
+[        ]   Build cache is disabled
+[        ] Caching disabled for task ':app:compileReleaseKotlin' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:compileReleaseKotlin' is not up-to-date because:
+[        ]   Task has failed previously.
+[        ] The input changes require a full rebuild for incremental task ':app:compileReleaseKotlin'.
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\kotlin', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] file or directory 'C:\practice\books\books\android\app\src\release\java', not found
+[        ] Kotlin source files: C:\practice\books\books\android\app\src\main\kotlin\com\example\books\MainActivity.kt, C:\practice\books\books\android\app\src\main\kotlin\jp\readlog\app\MainActivity.kt
+[        ] Java source files: C:\practice\books\books\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[        ] Script source files: 
+[        ] Script file extensions: 
+[        ] > Task :app:mergeReleaseNativeLibs
+[        ] Caching disabled for ExtractJniTransform: C:\practice\books\books\build\app\intermediates\flutter\release\libs.jar because:
+[        ]   Build cache is disabled
+[        ] Caching disabled for task ':app:mergeReleaseNativeLibs' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:mergeReleaseNativeLibs' is not up-to-date because:
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\app\intermediates\merged_native_libs\release\mergeReleaseNativeLibs\out has been removed.
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\app\intermediates\merged_native_libs\release\mergeReleaseNativeLibs\out\lib has been removed.
+[        ]   Output property 'outputDir' file C:\practice\books\books\build\app\intermediates\merged_native_libs\release\mergeReleaseNativeLibs\out\lib\arm64-v8a has been removed.
+[        ]   and more...
+[ +887 ms] AAPT2 aapt2-8.11.1-12782657-windows Daemon #0: shutdown
+[        ] AAPT2 aapt2-8.11.1-12782657-windows Daemon #1: shutdown
+[        ] AAPT2 aapt2-8.11.1-12782657-windows Daemon #2: shutdown
+[        ] AAPT2 aapt2-8.11.1-12782657-windows Daemon #3: shutdown
+[ +106 ms] AAPT2 aapt2-8.11.1-12782657-windows Daemon #4: shutdown
+[        ] AAPT2 aapt2-8.11.1-12782657-windows Daemon #5: shutdown
+[        ] AAPT2 aapt2-8.11.1-12782657-windows Daemon #6: shutdown
+[        ] AAPT2 aapt2-8.11.1-12782657-windows Daemon #7: shutdown
+[        ] Build 568683c7-1c2f-481b-a4ad-d168c2de3d64 is closed
+[        ] [Incubating] Problems report is available at: file:///C:/practice/books/books/build/reports/problems/problems-report.html
+[        ] Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[        ] You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[        ] For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+[        ] 185 actionable tasks: 159 executed, 26 up-to-date
+[        ] Watched directory hierarchies: [C:\flutter\packages\flutter_tools\gradle, C:\practice\books\books\android, C:\practice\Py\counter_app\android]
+[  +68 ms] Running Gradle task 'bundleRelease'... (completed in 60.7s)
+[  +13 ms] "flutter appbundle" took 61,692ms.
+[        ] Running 1 shutdown hook
+[   +1 ms] Shutdown hooks complete
+[ +146 ms] exiting with code 1
